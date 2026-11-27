@@ -1,16 +1,19 @@
-## Hi there 👋
+ I'm Efe
 
-<!--
-**EfeHakli/EfeHakli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Computer Engineering at Yalova University. My interests are algorithms, data analysis, and embedded systems, and I'm also improving myself in backend development and systems engineering.
 
-Here are some ideas to get you started:
+I'm focused on (27/11/2026)
+- Focusing on algorithms and agent-maze pathfinding experiments
+- Strengthening my fundamentals in embedded systems and C
+- Developing and integrating web backend designs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I'm into
+- Algorithms and data structures
+- Embedded systems
+- Backend development
+- Systems engineering
+- Data analysis
+
+Contact:
+- LinkedIn: (https://www.linkedin.com/in/efehakli/)
+- Email: efehakli3516@gmail.com
